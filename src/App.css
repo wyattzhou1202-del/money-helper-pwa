@@ -1,0 +1,19 @@
+.glass-card {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(226, 232, 240, 0.78);
+}
+
+.page-transition {
+  transition: transform 0.24s ease, opacity 0.24s ease;
+}
+
+.page-transition-enter {
+  opacity: 0;
+  transform: translateY(14px);
+}
+
+.page-transition-exit {
+  opacity: 0;
+  transform: translateY(-10px);
+}
